@@ -1,0 +1,17 @@
+﻿{
+  "name": "张红 · 咖啡师训练计划",
+  "short_name": "张红排班",
+  "description": "咖啡师 80 小时训练排班，逐日查看与打勾进度",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF3F7",
+  "theme_color": "#FFE3EA",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
